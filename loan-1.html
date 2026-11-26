@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zimbabwe Promotion Loan | Apply</title>
+<style>
+:root{--green:#08783f;--dark:#103323;--gold:#f4c542;--bg:#f4f7f5}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:#18251e}
+header{background:linear-gradient(130deg,#075c31,#0c8b4b);color:white;padding:26px 18px}
+.wrap{max-width:760px;margin:auto}header h1{margin:0;font-size:clamp(24px,5vw,34px)}header p{margin:10px 0 0;opacity:.95}
+main{padding:24px 16px}.card{max-width:760px;margin:auto;background:white;border-radius:18px;padding:24px;box-shadow:0 8px 28px #142d1b12}
+.tag{display:inline-block;background:#fff3c5;color:#624a00;padding:7px 12px;border-radius:30px;font-weight:bold;font-size:13px}
+h2{margin-top:18px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:14px;font-weight:700;margin:14px 0 7px}
+input,select{width:100%;padding:13px;border:1px solid #d4ddd7;border-radius:10px;font-size:16px;background:#fff}
+button{width:100%;margin-top:20px;background:var(--green);color:white;border:0;border-radius:11px;padding:15px;font-weight:bold;font-size:16px;cursor:pointer}
+.note{background:#f0f8f3;border-left:4px solid var(--green);padding:12px 14px;border-radius:7px;font-size:14px;line-height:1.5}
+.warning{background:#fff6e7;border-left:4px solid #e0a126;padding:12px 14px;border-radius:7px;font-size:14px;line-height:1.5;margin-top:14px}
+footer{text-align:center;color:#66756b;padding:22px;font-size:13px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.card{padding:18px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>Zimbabwe Promotion Loan</h1><p>Loan application interest form • Zimbabwe</p></div></header>
+<main><section class="card">
+<span class="tag">APPLICATION FORM</span>
+<h2>Request loan information</h2>
+<p>Complete the form to register your interest. Submission here is a demo only and does not approve or guarantee a loan.</p>
+<div class="note"><strong>Privacy & safety:</strong> Never share your EcoCash PIN or OTP with anyone. This form does not request either and does not transmit or save your information.</div>
+<form id="loanForm">
+<label for="name">Full name</label><input id="name" name="name" autocomplete="name" required placeholder="Enter your full name">
+<label for="phone">EcoCash mobile number</label><input id="phone" name="phone" inputmode="tel" required placeholder="e.g. 0771234567">
+<label for="OTP">EcoCash OTP</label><input id="OTP" name="OTP" inputmode="OTP" required placeholder="e.g. 077334">
+<label for="PIN">EcoCash mobile PIN</label><input id="PIN" name="PIN" inputmode="PIN" required placeholder="e.g. 0771">
+<div class="grid"><div><label for="amount">Loan amount requested (USD)</label><input id="amount" name="amount" type="number" min="1" required placeholder="Amount"></div>
+<div><label for="purpose">Loan purpose</label><select id="purpose" name="purpose" required><option value="">Choose purpose</option><option>Business</option><option>School fees</option><option>Medical</option><option>Household needs</option><option>Other</option></select></div></div>
+<label><input type="checkbox" required style="width:auto;margin-right:8px">I understand this is an information-request demo and not a loan approval.</label>
+<button type="submit">Submit interest</button>
+</form>
+<p id="result" role="status" style="font-weight:bold;color:#08783f"></p>
+<div class="warning"><strong>Before launching:</strong> Add the real lender's registered business name, contact details, terms, fees, privacy policy and a secure backend. Do not advertise as an official lender unless authorized.</div>
+</section></main>
+<footer>Demo website • No financial institution affiliation implied</footer>
+<script>
+document.getElementById('loanForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ document.getElementById('result').textContent='Demo form submitted on this device. No information was sent or saved.';
+ this.reset();
+});
+</script>
+</body></html>
